@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+    /* Spotify-inspired colors */
+    --spotify-green: #1DB954;
+    --spotify-green-hover: #1ed760;
+    --spotify-dark: #000000;
+    --spotify-gray: #121212;
+    --spotify-light-gray: #181818;
+    --spotify-lighter-gray: #282828;
+    --spotify-text: #ffffff;
+    --spotify-text-gray: #b3b3b3;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--spotify-gray);
+    color: var(--spotify-text);
+  }
+
+  * {
+    @apply transition-colors duration-200;
+  }
+
+  /* Custom scrollbar - Spotify style */
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #282828;
+    border-radius: 6px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3e3e3e;
+  }
+}
+
+@layer utilities {
+  .spotify-card {
+    background: var(--spotify-light-gray);
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+
+  .spotify-card:hover {
+    background: var(--spotify-lighter-gray);
+  }
+
+  .spotify-green-text {
+    color: var(--spotify-green);
+  }
+
+  .spotify-bg-green {
+    background: var(--spotify-green);
+  }
+
+  .spotify-bg-green:hover {
+    background: var(--spotify-green-hover);
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-in;
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft 0.3s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.4s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideInLeft {
+    from {
+      transform: translateX(-20px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      transform: scale(0.95);
+      opacity: 0;
+    }
+
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .hover-lift {
+    transition: transform 0.2s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+  }
+}

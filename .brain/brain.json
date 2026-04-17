@@ -1,0 +1,26 @@
+{
+  "meta": { "schema_version": "1.1.0", "awf_version": "3.3.0" },
+  "project": { 
+    "name": "TuneTrek",
+    "type": "Nền tảng học ngoại ngữ qua âm nhạc",
+    "status": "Đang phát triển (Giai đoạn hoàn thiện Google Auth)"
+  },
+  "tech_stack": { 
+    "frontend": "Next.js (App Router), TailwindCSS, Framer Motion, TypeScript",
+    "backend": "Node.js, Express, MongoDB (Mongoose), JWT, Google OAuth",
+    "deployment": "Vercel (FE) / Render (BE) (Dự kiến)"
+  },
+  "database_schema": {
+    "summary": "App lưu: thông tin user, bài hát, tiến độ học tập (flashcard srs)",
+    "tables": [
+      { "name": "User", "columns": ["username", "email", "password", "googleId", "avatar", "points"] },
+      { "name": "Song", "columns": ["title", "artist", "youtubeId", "lyrics", "difficulty"] }
+    ],
+    "relationships_explained": "1 User có thể học nhiều bài hát và giữ tiến độ riêng cho mỗi bài"
+  },
+  "features": [
+    "Xác thực: Đăng ký/đăng nhập truyền thống và Google OAuth (Đã hoàn thiện)",
+    "Học tập 4 Chế độ: Flashcard, Shadow Singing, Lấp ô trống (Vocab Echo), Phân tích nhạc lý",
+    "Giao diện: Thiết kế tối giản, loại bỏ Navbar khi chưa login để tập trung"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-04-12T00:00:00Z",
+  "working_on": {
+    "feature": "Lưu trữ kiến thức & Cập nhật UI",
+    "status": "completed"
+  },
+  "recent_changes": [
+    {
+      "type": "feature",
+      "description": "Tích hợp hoàn tất Google OAuth cho frontend và backend."
+    },
+    {
+      "type": "ux",
+      "description": "Ẩn Navbar đối với khách chưa Đăng nhập, thay avatar mặc định bằng nút Login."
+    },
+    {
+      "type": "ux",
+      "description": "Xóa nút Back To Home phiền phức ở trang Register/Login."
+    }
+  ],
+  "decisions_made": [
+    {
+      "decision": "Dùng Google Auth Library trực tiếp xác thực token Node.js thay vì dùng thư viện rườm rà (Passport)."
+    }
+  ]
+}
